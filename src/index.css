@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@701&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+
+html{
+  direction: rtl;
+}
+
+section{
+  background: url(assets/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+section .container{
+  width: 45%;
+  background: rgba(64, 64, 163, 0.484);
+  padding: 15px 25px;
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  border: 1px solid rgba(192, 192, 192, 0.669);
+  margin-right: 10%;
+}
+
+section .top-sec{
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 40px;
+  border-bottom: 1px solid  rgba(192, 192, 192, 0.669);
+  margin-bottom: 40px;
+}
+
+section .top-sec select{
+  width: 105%;
+  border-radius: 5px;
+  outline: none;
+  background: rgb(111, 113, 138);
+  padding: 2px 10px;
+  color: white;
+  font-size: 18x;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+section .top-sec h3{
+  font-size: 18px;
+  color: white;
+}
+
+section .top-sec .date{
+  width: 30%;
+}
+
+section .top-sec .date h4{
+  font-size: 18px;
+  color: white;
+}
+
+section .prayer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 25px;
+  background:rgba(44, 44, 122, 0.484) ;
+  margin-bottom: 20px;
+  color: white;
+  font-size: 17px;
+  border-radius: 5px;
+  border: 1px solid rgba(44, 44, 122, 0.484);
+}
